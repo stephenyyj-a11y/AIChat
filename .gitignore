@@ -1,0 +1,8 @@
+# Build output
+AIChat.app/
+
+# macOS
+.DS_Store
+
+# Claude
+.claude/
